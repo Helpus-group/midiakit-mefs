@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEFS · Mídia kit · House Music & Tech House</title>
+<meta name="description" content="MEFS, a nova identidade artística do DJ Mário Freitas. House Music e Tech House. Release, fotos e booking.">
+<meta property="og:title" content="MEFS · Mídia kit">
+<meta property="og:description" content="DJ Mário Freitas apresenta MEFS. House Music · Tech House.">
+<meta property="og:image" content="assets/fotos/hero.webp">
+<meta name="theme-color" content="#070a08">
+<link rel="icon" href="assets/logo-mefs.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/logo-mefs.webp">
+<link rel="preload" as="image" href="assets/fotos/hero.webp">
+<link rel="stylesheet" href="assets/cx/flow-field.css">
+<link rel="stylesheet" href="assets/cx/liquid-glass-button.css">
+<link rel="stylesheet" href="assets/cx/coverflow-slideshow.css">
+<link rel="stylesheet" href="assets/cx/soft-spot-button.css">
+<link rel="stylesheet" href="assets/cx/social-icons-bar.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="carregando">
+
+<!-- abertura: logo carregando -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-logo">
+    <img src="assets/logo-mefs.webp" alt="" width="1100" height="786">
+    <span class="loader-brilho"></span>
+  </div>
+  <div class="loader-barra"><span id="loader-barra"></span></div>
+  <p class="loader-txt">DJ Mário Freitas apresenta</p>
+</div>
+
+<!-- fundo da página toda: partículas que correm (Flow Field) -->
+<div class="fundo-global" id="fundo-global" aria-hidden="true">
+  <div data-cx="flow-field" data-particulas="1700" data-cores="#5fe07a,#2fb34f,#5d6661" data-velocidade="0.7" data-rastro="0.94" data-raio="190" data-fundo="#0b0c0c"></div>
+</div>
+<div class="grao" aria-hidden="true"></div>
+
+<header class="topo" id="topo">
+  <a class="topo-logo" href="#inicio" aria-label="MEFS, início"><img src="assets/logo-mefs.webp" alt="MEFS" width="1100" height="786"></a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#inicio" class="ativo">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#sonoridade">Sonoridade</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#booking">Booking</a>
+  </nav>
+  <div class="topo-redes">
+    <a data-link="instagram" target="_blank" rel="noopener" aria-label="Instagram"><span class="rede-ic" data-ic="instagram"></span></a>
+    <a data-link="soundcloud" target="_blank" rel="noopener" aria-label="SoundCloud"><span class="rede-ic" data-ic="soundcloud"></span></a>
+    <a data-link="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="rede-ic" data-ic="whatsapp"></span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 · INÍCIO -->
+<section class="hero" id="inicio" data-titulo="Início">
+  <div class="hero-in">
+    <div class="hero-texto">
+      <p class="apresenta entra">DJ Mário <b>Freitas</b> apresenta</p>
+      <h1 class="hero-logo entra"><img src="assets/logo-mefs.webp" alt="MEFS" width="1100" height="786"></h1>
+      <ul class="generos entra">
+        <li>House Music</li>
+        <li>Tech House</li>
+      </ul>
+      <p class="hero-frase entra">Uma nova identidade.<br>A mesma paixão pela música.</p>
+      <div class="hero-botoes entra">
+        <a class="botao" href="#booking">Solicitar booking <span class="seta" aria-hidden="true">→</span></a>
+        <a data-cx="liquid-glass-button" data-link="soundcloud" target="_blank" rel="noopener" data-superficie="escuro" data-material="clear" data-icone="diagonal">Ouvir no SoundCloud</a>
+      </div>
+      <ul class="hero-redes entra" aria-label="Redes do MEFS">
+        <li><a class="vidro rede-mini" data-link="instagram" target="_blank" rel="noopener"><span class="rede-ic" data-ic="instagram"></span><span><small>Instagram</small>@dj_mefs</span></a></li>
+        <li><a class="vidro rede-mini" data-link="soundcloud" target="_blank" rel="noopener"><span class="rede-ic" data-ic="soundcloud"></span><span><small>SoundCloud</small>MEFS</span></a></li>
+        <li><a class="vidro rede-mini" data-link="whatsapp" target="_blank" rel="noopener"><span class="rede-ic" data-ic="whatsapp"></span><span><small>WhatsApp</small><b data-texto="whatsappTexto"></b></span></a></li>
+      </ul>
+    </div>
+
+    <figure class="hero-foto entra">
+      <img src="assets/fotos/hero.webp" alt="DJ Mário Freitas, o MEFS, de braços cruzados com fone no pescoço" width="1080" height="800">
+      <figcaption class="vidro"><span class="ponto" aria-hidden="true"></span>Uma nova frequência</figcaption>
+    </figure>
+  </div>
+  <a class="rolar" href="#sobre" aria-label="Rolar para Sobre"><span></span></a>
+</section>
+
+<!-- 02 · SOBRE -->
+<section class="faixa sobre" id="sobre" data-titulo="Sobre">
+  <div class="sobre-esq">
+    <div class="sobre-titulo revela">
+      <p class="rotulo">Sobre</p>
+      <h2 class="titulo">Uma nova<br>frequência<i>.</i></h2>
+    </div>
+    <figure class="sobre-foto revela">
+      <img src="assets/fotos/perfil.webp" alt="MEFS de perfil, com fone no pescoço" width="1080" height="784" loading="lazy">
+      <figcaption class="vidro selo">
+        <small>Formação</small>
+        AIMEC – Academia Internacional de Música Eletrônica
+      </figcaption>
+    </figure>
+  </div>
+  <div class="sobre-texto vidro bloco revela">
+    <div class="release" id="release">
+      <p>A música eletrônica sempre foi mais do que som: é conexão, energia e expressão. É dessa essência que nasce MEFS, a nova identidade artística do DJ Mário Freitas.</p>
+      <p>Com formação pela AIMEC – Academia Internacional de Música Eletrônica, Mário Freitas construiu sua trajetória movido pela paixão pela música, pela pesquisa sonora e pela busca constante por evolução dentro da cena eletrônica.</p>
+      <p>Agora, em uma nova fase da carreira, assume o nome artístico MEFS, apresentando uma identidade renovada e direcionando seu trabalho para as vertentes House e Tech House.</p>
+      <div class="release-mais" id="release-mais"><div class="release-mais-in">
+        <p>Mais do que uma mudança de nome, MEFS representa uma evolução artística, uma nova assinatura sonora e um posicionamento que traduz sua personalidade e visão musical.</p>
+        <p>Com influências da cultura eletrônica e olhar atento às tendências da música mundial, MEFS busca construir sets dinâmicos, com identidade própria e energia crescente, proporcionando experiências que vão além da pista de dança.</p>
+      </div></div>
+    </div>
+    <div class="acoes">
+      <button class="link-acao" type="button" id="ler-mais" aria-expanded="false" aria-controls="release-mais">Ler release completo</button>
+      <button class="botao botao-pequeno" type="button" id="copiar-release">Copiar release</button>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · SONORIDADE -->
+<section class="faixa sonoridade" id="sonoridade" data-titulo="Sonoridade">
+  <figure class="sonoridade-foto revela">
+    <img src="assets/fotos/fone-mao.webp" alt="MEFS segurando o fone em direção à câmera" width="1080" height="799" loading="lazy">
+  </figure>
+  <div class="sonoridade-lado">
+    <div class="revela">
+      <p class="rotulo">Sonoridade</p>
+      <h2 class="titulo">House<br>&amp; Tech House<i>.</i></h2>
+    </div>
+    <div class="vidro bloco revela">
+      <p>Sua proposta musical combina grooves envolventes, linhas de baixo marcantes, batidas pulsantes e elementos rítmicos que criam atmosferas dançantes e conectam a pista a uma experiência única.</p>
+      <ul class="pilares">
+        <li class="vidro"><span>01</span>Grooves envolventes</li>
+        <li class="vidro"><span>02</span>Linhas de baixo marcantes</li>
+        <li class="vidro"><span>03</span>Batidas pulsantes</li>
+        <li class="vidro"><span>04</span>Energia crescente</li>
+      </ul>
+      <div class="sonoridade-onda" aria-hidden="true"><canvas class="onda" data-barras="90"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · GALERIA -->
+<section class="faixa galeria" id="galeria" data-titulo="Galeria">
+  <div class="galeria-topo">
+    <div class="revela">
+      <p class="rotulo">Galeria</p>
+      <h2 class="titulo">Em foco<i>.</i></h2>
+    </div>
+    <div class="galeria-lado revela">
+      <p>Fotos oficiais do MEFS. Arraste ou use as setas, e baixe todas em alta.</p>
+      <a data-cx="soft-spot-button" data-link="presskit" data-icone="baixar" data-cor="#151817" data-cor-spot="#eceeed" data-cor-spot-hover="#5fe07a" data-cor-icone="#0b0c0c" download>Presskit · fotos em alta</a>
+    </div>
+  </div>
+  <div class="galeria-carrossel revela" id="galeria-carrossel"></div>
+</section>
+
+<!-- 05 · BOOKING -->
+<section class="faixa booking" id="booking" data-titulo="Booking">
+  <div class="booking-topo">
+    <div class="revela">
+      <p class="rotulo">Booking</p>
+      <h2 class="titulo">Vamos<br>conectar<i>?</i></h2>
+    </div>
+    <div class="booking-texto revela">
+      <p>Disponível para eventos, clubs e experiências musicais.</p>
+      <a data-cx="soft-spot-button" data-link="whatsapp" target="_blank" rel="noopener" data-icone="enviar" data-cor="#5fe07a" data-cor-texto="#06140a" data-cor-spot="#06140a" data-cor-spot-hover="#eceeed" data-cor-icone="#5fe07a" data-spot="44">Solicitar orçamento</a>
+    </div>
+  </div>
+
+  <ul class="redes-cartoes">
+    <li class="revela">
+      <a class="vidro rede-cartao" data-link="whatsapp" target="_blank" rel="noopener">
+        <span class="rede-ic" data-ic="whatsapp"></span>
+        <small>WhatsApp · booking</small>
+        <strong data-texto="whatsappTexto"></strong>
+        <span class="rede-cta">Chamar agora ↗</span>
+      </a>
+    </li>
+    <li class="revela">
+      <a class="vidro rede-cartao" data-link="instagram" target="_blank" rel="noopener">
+        <span class="rede-ic" data-ic="instagram"></span>
+        <small>Instagram</small>
+        <strong>@dj_mefs</strong>
+        <span class="rede-cta">Seguir ↗</span>
+      </a>
+    </li>
+    <li class="revela">
+      <a class="vidro rede-cartao" data-link="soundcloud" target="_blank" rel="noopener">
+        <span class="rede-ic" data-ic="soundcloud"></span>
+        <small>SoundCloud</small>
+        <strong>MEFS</strong>
+        <span class="rede-cta">Ouvir os sets ↗</span>
+      </a>
+    </li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <img src="assets/logo-mefs.webp" alt="MEFS" width="1100" height="786" loading="lazy">
+  <p>Mídia kit MEFS · DJ Mário Freitas · House Music &amp; Tech House</p>
+  <nav data-cx="social-icons-bar" data-tamanho="42" data-padding="11" data-espaco="10" aria-label="Redes do MEFS">
+    <a data-link="instagram" data-icone="instagram">Instagram</a>
+    <a data-link="soundcloud" data-icone="soundcloud">SoundCloud</a>
+    <a data-link="whatsapp" data-icone="whatsapp">WhatsApp</a>
+  </nav>
+  <button type="button" class="link-acao" id="salvar-pdf">Salvar mídia kit em PDF</button>
+</footer>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="assets/cx/flow-field.js"></script>
+<script src="assets/cx/liquid-glass-button.js"></script>
+<script src="assets/cx/coverflow-slideshow.js"></script>
+<script src="assets/cx/soft-spot-button.js"></script>
+<script src="assets/cx/social-icons-bar.js"></script>
+</body>
+</html>

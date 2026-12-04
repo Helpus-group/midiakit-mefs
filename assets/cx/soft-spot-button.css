@@ -1,0 +1,14 @@
+/* Soft Spot Button · cx-soft-spot-button */
+.cx-soft-spot-button { --cx-sp-fundo: var(--fundo-2); --cx-sp-texto: var(--texto); --cx-sp-spot: var(--texto); --cx-sp-spot-hover: var(--acento); --cx-sp-icone: var(--fundo); --cx-sp-tam: 40px;
+  position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; gap: 14px; padding: 6px 6px 6px 22px; border: 1px solid var(--linha); border-radius: 100px; cursor: pointer;
+  background: var(--cx-sp-fundo); color: var(--cx-sp-texto); font: 500 16px/1.2 var(--fonte-texto); letter-spacing: -.025em; text-decoration: none; transition: color .35s .05s; }
+.cx-soft-spot-button.is-esquerda { flex-direction: row-reverse; padding: 6px 22px 6px 6px; }
+.cx-sp-rotulo { position: relative; z-index: 1; }
+.cx-sp-spot { position: relative; width: var(--cx-sp-tam); height: var(--cx-sp-tam); flex: none; display: grid; place-items: center; color: var(--cx-sp-icone); }
+.cx-sp-spot::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: var(--cx-sp-spot); transition: transform .6s var(--ease), background .35s; }
+.cx-sp-spot svg { position: relative; width: 45%; height: 45%; transition: transform .45s var(--ease); }
+.cx-soft-spot-button:hover, .cx-soft-spot-button:focus-visible { color: var(--cx-sp-icone); }
+.cx-soft-spot-button:hover .cx-sp-spot::before, .cx-soft-spot-button:focus-visible .cx-sp-spot::before { transform: scale(12); background: var(--cx-sp-spot-hover); }
+.cx-soft-spot-button:hover .cx-sp-spot svg { transform: translateX(2px) rotate(-8deg); }
+.cx-soft-spot-button:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .cx-sp-spot::before, .cx-sp-spot svg { transition: none; } }
