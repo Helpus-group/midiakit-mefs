@@ -40,6 +40,7 @@
     whatsapp: C.whatsapp ? `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(C.mensagem || "")}` : "",
     instagram: C.instagram || "",
     soundcloud: C.soundcloud || "",
+    fotos: C.fotos || "",
     presskit: C.presskit || ""
   };
   $$("[data-link]").forEach(a => {

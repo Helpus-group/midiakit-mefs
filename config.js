@@ -6,7 +6,8 @@ window.MEFS = {
   mensagem: "Olá, MEFS! Vi seu mídia kit e quero conversar sobre uma data.",
   instagram: "https://www.instagram.com/dj_mefs/",
   soundcloud: "https://soundcloud.com/mario-freitas-595001238",
-  // Fotos em alta: .zip com as 8 fotos e a logo da pasta Entrada (o DJ não tem pasta no Drive).
+  // Downloads, montados por fonte/montar_zips.py: só as fotos (Galeria) e o presskit completo (Sobre: Fotos, Logotipo, Release).
+  fotos: "assets/fotos-mefs.zip",
   presskit: "assets/presskit-mefs.zip",
 
   // Galeria: as 4 primeiras aparecem na seção; todas abrem na ampliação.
